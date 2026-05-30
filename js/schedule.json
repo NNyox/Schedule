@@ -1,0 +1,231 @@
+{
+  "Mynor": {
+    "courses": [
+      "Fisica",
+      "Dibujo Tecnico",
+      "Ingles A1",
+      "Matematica II",
+      "Redaccion"
+    ],
+
+    "monday": {
+      "start": "10:00",
+      "end": "16:40",
+      "schedule": [
+        {
+          "class": "Fisica",
+          "start": "10:00",
+          "end": "11:40",
+          "classroom": "G103"
+        },
+        {
+          "class": "Redaccion",
+          "start": "13:00",
+          "end": "14:40",
+          "classroom": "G103"
+        },
+        {
+          "class": "Ingles A1",
+          "start": "15:00",
+          "end": "16:40",
+          "classroom": "G103"
+        }
+      ]
+    },
+
+    "tuesday": {
+      "start": "08:50",
+      "end": "11:40",
+      "schedule": [
+        {
+          "class": "Matematica II",
+          "start": "08:50",
+          "end": "09:40",
+          "classroom": "G103"
+        },
+        {
+          "class": "Matematica II",
+          "start": "10:00",
+          "end": "11:40",
+          "classroom": "G103"
+        }
+      ]
+    },
+
+    "wednesday": {
+      "start": "08:00",
+      "end": "17:00",
+      "schedule": [
+        {
+          "class": "Fisica",
+          "start": "08:00",
+          "end": "09:40",
+          "classroom": "F205"
+        },
+        {
+          "class": "Ingles A1",
+          "start": "10:00",
+          "end": "11:40",
+          "classroom": "G103"
+        },
+        {
+          "class": "Dibujo Tecnico",
+          "start": "12:30",
+          "end": "15:00",
+          "classroom": "G101"
+        },
+        {
+          "class": "Dibujo Tecnico",
+          "start": "15:20",
+          "end": "17:00",
+          "classroom": "G101"
+        }
+      ]
+    },
+
+    "thursday": {
+      "start": "08:00",
+      "end": "16:40",
+      "schedule": [
+        {
+          "class": "Fisica",
+          "start": "08:00",
+          "end": "09:40",
+          "classroom": "F205"
+        },
+        {
+          "class": "Matematica II",
+          "start": "10:00",
+          "end": "11:40",
+          "classroom": "G103"
+        },
+        {
+          "class": "Redaccion",
+          "start": "13:00",
+          "end": "14:40",
+          "classroom": "G103"
+        },
+        {
+          "class": "Ingles A1",
+          "start": "15:00",
+          "end": "16:40",
+          "classroom": "G103"
+        }
+      ]
+    },
+
+    "friday": "free",
+    "saturday": "free",
+    "sunday": "free"
+  },
+
+
+
+  "Yubana": {
+    "courses": [
+      "Redaccion",
+      "Modelos Mat.",
+      "Administracion",
+      "Contabilidad I",
+      "Ingles A2"
+    ],
+
+    "monday": {
+      "start": "08:00",
+      "end": "14:40",
+      "schedule": [
+        {
+          "class": "Ingles A2",
+          "start": "08:00",
+          "end": "09:40",
+          "classroom": "E102"
+        },
+        {
+          "class": "Redaccion",
+          "start": "10:00",
+          "end": "11:40",
+          "classroom": "E102"
+        },
+        {
+          "class": "Administracion",
+          "start": "13:00",
+          "end": "14:40",
+          "classroom": "E102"
+        }
+      ]
+    },
+
+    "tuesday": {
+      "start": "13:00",
+      "end": "16:40",
+      "schedule": [
+        {
+          "class": "Modelos Mat.",
+          "start": "13:00",
+          "end": "14:40",
+          "classroom": "E102"
+        },
+        {
+          "class": "Contabilidad I",
+          "start": "15:00",
+          "end": "16:40",
+          "classroom": "E102"
+        }
+      ]
+    },
+
+    "wednesday": {
+      "start": "08:00",
+      "end": "14:40",
+      "schedule": [
+        {
+          "class": "Ingles A2",
+          "start": "08:00",
+          "end": "09:40",
+          "classroom": "E102"
+        },
+        {
+          "class": "Redaccion",
+          "start": "10:00",
+          "end": "11:40",
+          "classroom": "E102"
+        },
+        {
+          "class": "Administracion",
+          "start": "13:00",
+          "end": "14:40",
+          "classroom": "E102"
+        }
+      ]
+    },
+
+    "thursday": {
+      "start": "10:00",
+      "end": "16:40",
+      "schedule": [
+        {
+          "class": "Ingles A2",
+          "start": "10:00",
+          "end": "11:40",
+          "classroom": "E102"
+        },
+        {
+          "class": "Modelos Mat.",
+          "start": "13:00",
+          "end": "14:40",
+          "classroom": "E102"
+        },
+        {
+          "class": "Contabilidad I",
+          "start": "15:00",
+          "end": "16:40",
+          "classroom": "E102"
+        }
+      ]
+    },
+
+    "friday": "free",
+    "saturday": "free",
+    "sunday": "free"
+  }
+}

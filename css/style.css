@@ -1,0 +1,386 @@
+html,
+body {
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100dvh;
+}
+body {
+  --lineColor: #f2e5dd;
+  background-color: #fefefd;
+  background-image:
+    linear-gradient(var(--lineColor) 1px, transparent 1px),
+    linear-gradient(90deg, var(--lineColor) 1px, transparent 1px);
+  background-size: calc(100% / 25);
+}
+* {
+  transition: all ease-out .7s;
+  color: #513a45;
+  text-align: center;
+  font-family: "Quicksand";
+  font-weight: 500;
+  user-select: none;
+}
+
+/* Swal */
+.swal2-container {
+  background-color: #FEFEFD;
+}
+.swal2-container > * {
+  color: #513a45;
+}
+.swal2-styled {
+  background-color: #F2E5DD;
+  color: #513a45;
+}
+.swal2-styled:hover {
+  background-color: #c49191;
+}
+.swal2-title {
+  font-family: "Borel";
+}
+.swal2-text {
+  font-family: "Quicksand";
+}
+
+window,
+subwindow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 2%;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: 5% 10% 1fr; /* Header + Título + contenido */
+  gap: 5px;
+  --thickness: calc(100% + 5px); /* Grosor de la sombra */
+}
+windowTitle {
+  display: grid;
+  place-items: center;
+}
+windowTitle > span {
+  font-size: clamp(16px, 8vw, 35px);
+  font-family: "Borel";
+  font-weight: bold;
+  margin: 0;
+}
+button {
+  background: none;
+  border: none;
+  font-size: 1.5em;
+  cursor: pointer;
+  color: #513a45;
+}
+.center {
+  display: grid;
+  place-items: center;
+}
+.container1,
+.container2 {
+  position: relative;
+  border-radius: 2pc;
+  width: 100%;
+  height: 98%;
+}
+.container1 {
+  background-color: #f2e5dd;
+}
+.container2 {
+  background-color: #fefefd;
+}
+.container1::after,
+.container2::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 2pc;
+  width: 100%;
+  height: var(--thickness);
+  z-index: -1;
+  content: "";
+}
+.container1::after {
+  background-color: #c49191;
+}
+.container2::after {
+  background-color: #f2e5dd;
+}
+.parallax {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+body > person {
+  display: none;
+}
+.icon {
+  width: 30px;
+  height: 30px;
+}
+.icon path {
+  stroke: #513a45;
+}
+.icon:not(.light) {
+  stroke-width: 1.5;
+}
+.icon.light {
+  stroke-width: 2;
+}
+
+/* header */
+header {
+  padding: 0 2%;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 10% 1fr 10%;
+  place-items: center;
+}
+header > text {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Background */
+background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background-color: white;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+background > scalable {
+  display: grid;
+  place-items: center;
+  grid-template-rows: 10% 1fr 10%;
+}
+background > scalable > .image {
+  /* position: absolute; */
+  width: 50vw;
+  max-width: 350px;
+  aspect-ratio: 1/1;
+  background-image: url("../assets/svgs/nut-svgrepo-com.svg");
+  background-size: contain;
+  animation: rotate linear infinite .7s;
+}
+@keyframes rotate {
+  from {rotate: 0deg;}
+  to {rotate: 360deg;}
+}
+@keyframes pulse {
+  0% {opacity: 1;}
+  50% {opacity: 0;}
+  100% {opacity: 1;}
+}
+background > .image > img {
+  object-fit: contain;
+}
+
+background > loader {
+  width: 100%;
+  height: 20%;
+  position: relative;
+}
+background > loader > text {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* MAIN */
+.main {
+  height: 100%;
+  position: relative;
+}
+persons {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  place-items: center;
+  gap: 10px;
+}
+person {
+  width: 100%;
+  max-width: 350px;
+  height: 100%;
+  grid-template-rows: 10% 10% 1fr;
+  display: grid;
+  gap: 10px;
+}
+/* person {
+  width: 100%;
+  max-width: 350px;
+} */
+person > name {
+  display: grid;
+  place-items: center;
+  font-size: clamp(20px, 4vw, 25px);
+  font-weight: bold;
+}
+person > status {
+  display: grid;
+  place-items: center;
+  font-size: clamp(15px, 4vw, 20px);
+}
+person > schedules {
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+  padding: 7%;
+  box-sizing: border-box;
+}
+person > schedules > schedule {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+}
+titles {
+  font-size: clamp(7px, 2vw, 15px);
+  font-weight: 600;
+  text-align: left;
+}
+/* @media (max-width: 500px) {
+  titles {
+    font-weight: 600;
+  }
+} */
+.title1::before {
+  content: "ּ● ";
+}
+.title2::before {
+  content: "○ ";
+  margin-left: 7%;
+}
+.active > * {
+  animation: xd 1s linear infinite alternate;
+}
+@keyframes xd {
+  from {
+    color: goldenrod;
+  }
+  to {
+    color: orange;
+  }
+}
+
+/* Homeworks */
+homeworks {
+  overflow-y: scroll;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  /* grid-template-rows: repeat(5, 1fr); */
+  grid-auto-rows: 20%;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  place-items: center;
+}
+homework {
+  position: relative;
+  width: 100%;
+  height: 80%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 2fr;
+  gap: 5px;
+}
+homework > * {
+  display: grid;
+  place-items: center;
+  font-size: clamp(7px, 2vw, 15px);
+}
+homework > erase {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 0, 0, .7);
+  color: #F2E5DD;
+  border-radius: 1pc;
+  opacity: 0;
+}
+/* homework:active > erase {
+  opacity: 1;
+} */
+homework > homeworkTitle {
+  grid-column: span 2 / 3;
+}
+/* Add */
+adder {
+  position: relative;
+  gap: 10px;
+  display: grid;
+  grid-template-rows: 1fr 1fr 5fr;
+}
+adder > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+adder > div::placeholder {
+  color: #513a45;
+}
+adder > div > .clear,
+adder > div > .clear:focus {
+  width: 90%;
+  border: none;
+  outline: none;
+  background: none;
+  appearance: none;
+
+  /* font-size: inherit; */
+}
+input[type="datetime-local"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+  display: none;
+  -webkit-appearance: none;
+}
+adder > div > textarea {
+  height: 90%;
+  place-content: center;
+}
+
+/* Calendar */
+calendar {
+  display: grid;
+  grid-template-rows: repeat(5, 1fr);
+  gap: 20px;
+}
+day {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  place-items: center;
+  gap: 10px;
+}
+
+/* footer */
+#alerts {
+  width: 100%;
+  height: 10%;
+}
+
+@media (min-width: 500px) {
+  homeworks {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  calendar {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  calendar #friday {
+    grid-column: span 2/3;
+  }
+}

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- <link rel="stylesheet" href="css/sweetalert2.min.css" /> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Borel&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Borel&family=Lobster&family=Quicksand&display=swap"
+      rel="stylesheet"
+    />
+    <title>Horario</title>
+  </head>
+  <body>
+    <person class="person">
+      <name class="container2"></name>
+      <status class="container1"></status>
+      <schedules class="container1"></schedules>
+    </person>
+
+    <window id="Main">
+      <header>
+        <button class="open Homeworks">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24"/>
+            <path d="M12 6.90909C10.8999 5.50893 9.20406 4.10877 5.00119 4.00602C4.72513 3.99928 4.5 4.22351 4.5 4.49965C4.5 6.54813 4.5 14.3034 4.5 16.597C4.5 16.8731 4.72515 17.09 5.00114 17.099C9.20405 17.2364 10.8999 19.0998 12 20.5M12 6.90909C13.1001 5.50893 14.7959 4.10877 18.9988 4.00602C19.2749 3.99928 19.5 4.21847 19.5 4.49461C19.5 6.78447 19.5 14.3064 19.5 16.5963C19.5 16.8724 19.2749 17.09 18.9989 17.099C14.796 17.2364 13.1001 19.0998 12 20.5M12 6.90909L12 20.5" stroke-linejoin="round"/>
+            <path d="M19.2353 6H21.5C21.7761 6 22 6.22386 22 6.5V19.539C22 19.9436 21.5233 20.2124 21.1535 20.0481C20.3584 19.6948 19.0315 19.2632 17.2941 19.2632C14.3529 19.2632 12 21 12 21C12 21 9.64706 19.2632 6.70588 19.2632C4.96845 19.2632 3.64156 19.6948 2.84647 20.0481C2.47668 20.2124 2 19.9436 2 19.539V6.5C2 6.22386 2.22386 6 2.5 6H4.76471" stroke-linejoin="round"/>
+            </svg>
+        </button>
+        <text class="hourNow"></text>
+        <button class="open Calendar">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24"/>
+            <path d="M3 8.26667V19C3 19.5523 3.44772 20 4 20H20C20.5523 20 21 19.5523 21 19V8.26667M3 8.26667V5C3 4.44772 3.44772 4 4 4H20C20.5523 4 21 4.44772 21 5V8.26667M3 8.26667H21" stroke-linejoin="round"/>
+            <path d="M7 2V5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M17 2V5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 11H16" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 17H16" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13 11H11" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13 17H11" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 11H6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 17H6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 14H16" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13 14H11" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 14H6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </header>
+
+      <windowTitle>
+        <span>✨ Mis Asignaturas ✨</span>
+      </windowTitle>
+      <persons></persons>
+    </window>
+
+    <window id="Homeworks">
+      <header>
+        <button class="close Homeworks">
+          <svg class="icon light" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24"/>
+            <path d="M15 20L8 12L15 5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+        <void></void>
+        <button class="open Add">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24"/>
+            <path d="M15.6287 5.12132L4.31497 16.435M15.6287 5.12132L19.1642 8.65685M15.6287 5.12132L17.0429 3.70711C17.4334 3.31658 18.0666 3.31658 18.4571 3.70711L20.5784 5.82843C20.969 6.21895 20.969 6.85212 20.5784 7.24264L19.1642 8.65685M7.85051 19.9706L4.31497 16.435M7.85051 19.9706L19.1642 8.65685M7.85051 19.9706L3.25431 21.0312L4.31497 16.435" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+      </header>
+
+      <windowTitle>
+        <span>📕 Mis Tareas 📕</span>
+      </windowTitle>
+
+      <homeworks>
+        <close></close>
+      </homeworks>
+    </window>
+
+    <subwindow id="Add">
+      <header>
+        <button class="close Add">
+          <svg class="icon light" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24"/>
+            <path d="M15 20L8 12L15 5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+        <void></void>
+        <button id="add" class="plus">
+          <svg class="icon light" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24"/>
+            <path d="M12 4V20" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 12H20 12" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+      </header>
+
+      <windowTitle>
+        <span>📗 Agregar Tarea 📗</span>
+      </windowTitle>
+      <adder>
+        <div class="container1">
+          <input
+            id="datetime"
+            type="datetime-local"
+            placeholder="Fecha de entrega"
+            class="clear"
+            id=""
+          />
+        </div>
+        <div class="container1">
+          <select id="assignment" class="clear" id="asignature">
+            <option value="">Seleccionar asignatura</option>
+          </select>
+        </div>
+        <div class="container2">
+          <textarea
+            id="homeworkTitle"
+            placeholder="Tarea"
+            class="clear"
+          ></textarea>
+        </div>
+      </adder>
+    </subwindow>
+
+    <window id="Calendar">
+      <header>
+        <button class="close Calendar">
+          <svg class="icon light" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24"/>
+            <path d="M15 20L8 12L15 5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+      </header>
+
+      <windowTitle>
+        <span>📅 Revisar dia 📅</span>
+      </windowTitle>
+      <calendar>
+        <button id="monday" class="open Day container1">Lunes</button>
+        <button id="tuesday" class="open Day container1">Martes</button>
+        <button id="wednesday" class="open Day container1">Miercoles</button>
+        <button id="thursday" class="open Day container1">Jueves</button>
+        <button id="friday" class="open Day container1">Viernes</button>
+      </calendar>
+    </window>
+
+    <subwindow id="Day">
+      <header>
+        <button class="close Day">
+          <svg class="icon light" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24"/>
+            <path d="M15 20L8 12L15 5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </header>
+      <windowTitle>
+        <span>📚 Dia Seleccionado 📚</span>
+      </windowTitle>
+      <day></day>
+    </subwindow>
+
+    <footer id="alerts"></footer>
+
+    <background class="center">
+      <scalable>
+        <windowTitle>
+          <span>Por favor, espere...</span>
+        </windowTitle>
+        <svg
+          class="image"
+          viewBox="0 0 16 16"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M15 4L8 0L1 4V12L8 16L15 12V4ZM8 11C9.65685 11 11 9.65685 11 8C11 6.34315 9.65685 5 8 5C6.34315 5 5 6.34315 5 8C5 9.65685 6.34315 11 8 11Z"
+            fill="#513a45"
+          />
+        </svg>
+        <span class="text"
+          >Estamos ejecutando todo para evitar bugs visuales o de
+          compilación...</span
+        >
+      </scalable>
+    </background>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2"></script>
+    <script src="./js/functions.js" type="module"></script>
+    <script src="./js/charge.js" type="module"></script>
+    <script src="./js/audio.js" type="module"></script>
+    <script src="./js/script.js" type="module"></script>
+    <script src="./js/windows/Homeworks.js" type="module"></script>
+    <script src="./js/windows/Calendar.js" type="module"></script>
+    <!-- <script src="./js/notifications.js" type="module"></script> -->
+  </body>
+</html>
