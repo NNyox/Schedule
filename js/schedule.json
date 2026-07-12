@@ -35,7 +35,7 @@
 
     "tuesday": {
       "start": "08:50",
-      "end": "11:40",
+      "end": "15:50",
       "schedule": [
         {
           "class": "Matematica II",
@@ -48,13 +48,25 @@
           "start": "10:00",
           "end": "11:40",
           "classroom": "G103"
+        },
+        {
+          "class": "Dibujo Tecnico",
+          "start": "13:00",
+          "end": "14:40",
+          "classroom": "D102"
+        },
+        {
+          "class": "Dibujo Tecnico",
+          "start": "15:00",
+          "end": "15:50",
+          "classroom": "D102"
         }
       ]
     },
 
     "wednesday": {
       "start": "08:00",
-      "end": "17:00",
+      "end": "14:40",
       "schedule": [
         {
           "class": "Fisica",
@@ -70,14 +82,8 @@
         },
         {
           "class": "Dibujo Tecnico",
-          "start": "12:30",
-          "end": "15:00",
-          "classroom": "G101"
-        },
-        {
-          "class": "Dibujo Tecnico",
-          "start": "15:20",
-          "end": "17:00",
+          "start": "13:00",
+          "end": "14:40",
           "classroom": "G101"
         }
       ]
